@@ -1,21 +1,28 @@
 # Spelling Bee Cracker
 
-A command-line solver for the NYT Spelling Bee. Given the puzzle's letters, it lists every dictionary word that fits the rules.
+A command-line solver for the NYT Spelling Bee, written in TypeScript. Given the puzzle's letters, it lists every dictionary word that fits the rules.
 
 ## Requirements
 
-- Node.js (no other dependencies)
+- Node.js
+- Yarn
+
+## Getting started
+
+```bash
+yarn install
+```
 
 ## Usage
 
 ```bash
-node app.js '<outer letters>' '<center letter>'
+yarn dev '<outer letters>' '<center letter>'
 ```
 
 Example:
 
 ```bash
-node app.js 'acdeit' 'r'
+yarn dev 'acdeit' 'r'
 ```
 
 The output includes every word that:
@@ -25,6 +32,14 @@ The output includes every word that:
 - uses only the puzzle's 7 letters (letters can repeat)
 
 The search time is printed with the results.
+
+## Scripts
+
+| Command      | Description                           |
+| ------------ | ------------------------------------- |
+| `yarn dev`   | Run the TypeScript source directly    |
+| `yarn build` | Compile `src/` to `dist/`             |
+| `yarn start` | Run the compiled build from `dist/`   |
 
 ## Limitations
 
